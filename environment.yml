@@ -1,0 +1,16 @@
+name: medfeat
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pyyaml>=6.0
+  - numpy
+  - pandas>=2.0.0
+  - xgboost==3.0.3
+  - scikit-learn
+  - openai
+  - pip
+  - pip:
+    - shap
+    - python-dotenv

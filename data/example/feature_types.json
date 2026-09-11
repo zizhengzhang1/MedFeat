@@ -1,0 +1,13 @@
+{
+  "age": "static",
+  "sex": "static",
+  "comorbidity_count": "static",
+  "admission_type": "static",
+  "heart_rate": "dynamic",
+  "systolic_bp": "dynamic",
+  "diastolic_bp": "dynamic",
+  "respiratory_rate": "dynamic",
+  "spo2": "dynamic",
+  "temperature": "dynamic",
+  "lactate": "dynamic"
+}

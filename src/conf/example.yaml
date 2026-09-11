@@ -1,0 +1,13 @@
+data_root: "data/example/"
+
+data_wide_root: "data.csv"
+feature_values: "feature_values.json"
+feature_types_path: "feature_types.json"
+
+id_column: "patient_id"
+
+dynamic_column_template: "{feature}_t{timepoint}"
+timepoints: [0, 1, 2]
+
+label_column:
+- "deterioration"
